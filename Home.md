@@ -23,7 +23,8 @@ Unlike social or cloud-based apps, SeaNotes keeps your data local and under your
 * Role (for crew)
 * Country of origin
 * Contact info (optional)
-* Photo (stored locally)
+* Casino buddies if enabled in settings (Casino Features)
+
 ### 📸 Photos
 * Capture or upload photos directly in the app
 * Images are:
