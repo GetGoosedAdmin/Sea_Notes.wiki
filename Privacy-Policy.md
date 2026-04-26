@@ -17,7 +17,7 @@ This includes:
 * Itinerary and location data
 * Photos added by the user
 
-# SeaNotes does not transmit, upload, or store your data on any external servers.
+## SeaNotes does not transmit, upload, or store your data on any external servers.
 
 ## Photos
 
@@ -27,7 +27,7 @@ Photos captured or uploaded in SeaNotes:
 * Are reduced in quality intentionally to conserve storage space
 * Are not shared or transmitted by the application
 
-## # If you want a high-quality photos with your favorite people \ crew do it outside of the application with the person(s) permission.
+## If you want a high-quality photos with your favorite people \ crew do it outside of the application with the person(s) permission.
 
 ## Data Export and Backup
 
