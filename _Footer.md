@@ -1,0 +1,1 @@
+[See Our Privacy Policy here](https://github.com/GetGoosedAdmin/Sea_Notes/wiki/Privacy-Policy)
