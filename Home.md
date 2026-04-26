@@ -7,40 +7,40 @@ Unlike social or cloud-based apps, SeaNotes keeps your data local and under your
 ## Core Features
 
 ### 🛳️ Sailings
-Create and manage cruise sailings
-Track embark and disembark dates
-Add itinerary details per day (ports or “At Sea”)
-Store sailing-specific details like:
-Stateroom and attendant
-Dining table and wait staff
-Notes for each sailing
+* Create and manage cruise sailings
+* Track embark and disembark dates
+* Add itinerary details per day (ports or “At Sea”)
+* Store sailing-specific details like:
+* Stateroom and attendant
+* Dining table and wait staff
+* Notes for each sailing
 ### 👥 Passengers & Crew
-Record people you meet onboard
-Separate tracking for passengers and crew
-Assign people to multiple sailings
-Store:
-Name and notes
-Role (for crew)
-Country of origin
-Contact info (optional)
-Photo (stored locally)
+* Record people you meet onboard
+* Separate tracking for passengers and crew
+* Assign people to multiple sailings
+* Store:
+* Name and notes
+* Role (for crew)
+* Country of origin
+* Contact info (optional)
+* Photo (stored locally)
 ### 📸 Photos
-Capture or upload photos directly in the app
-Images are:
-Stored locally only
-Cropped and optimized to reduce storage usage
-Displayed as oval thumbnails
+* Capture or upload photos directly in the app
+* Images are:
+* Stored locally only
+* Cropped and optimized to reduce storage usage
+* Displayed as oval thumbnails
 ### 🧭 Shared Sailing History
-Track which sailings you met someone on
-Add notes per sailing interaction
-Associate locations and venues onboard
+* Track which sailings you met someone on
+* Add notes per sailing interaction
+* Associate locations and venues onboard
 ### 📊 Stats
-Sailings Logged
-Sailing Nights
-Passengers
-Crew
-Locations visited (based on itineraries imported into sailings)
-Days Until Next Cruise
+* Sailings Logged
+* Sailing Nights
+* Passengers
+* Crew
+* Locations visited (based on itineraries imported into sailings)
+* Days Until Next Cruise
 ### 🎯 Loyalty Tracker
 
 Supports multiple cruise line loyalty systems:
@@ -50,18 +50,18 @@ Supports multiple cruise line loyalty systems:
 
 Features:
 
-Automatic calculation based on sailing data
-Occupancy-based multipliers where applicable
-Loyalty level estimation per program
-Points awarded only after cruise completion
+* Automatic calculation based on sailing data
+* Occupancy-based multipliers where applicable
+* Loyalty level estimation per program
+Points show up only after cruise completion (Just like the real thing)
 ### 💾 Backup & Restore
-Export your data to XML
-Import from XML backups
-File picker support for flexible storage locations
+* Export your data to XML
+* Import from XML backups
+* File picker support for flexible storage locations
 ### ⚙️ Settings
-Dark mode toggle
-Delete all data with confirmation
-Backup and restore tools
+* Dark mode toggle
+* Delete all data with confirmation
+* Backup and restore tools
 
 
 SeaNotes is built with privacy as a core principle:
