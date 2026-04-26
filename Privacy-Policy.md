@@ -27,7 +27,7 @@ Photos captured or uploaded in SeaNotes:
 * Are reduced in quality intentionally to conserve storage space
 * Are not shared or transmitted by the application
 
-# If you want a high-quality photos with your favorite people \ crew do it outside of the application with the person(s) permission.
+## # If you want a high-quality photos with your favorite people \ crew do it outside of the application with the person(s) permission.
 
 ## Data Export and Backup
 
@@ -39,7 +39,7 @@ Exported files:
 * Are stored wherever the user chooses (via file picker)
 * Should be handled securely by the user
 
-# **SeaNotes does not automatically back up or sync your data.**
+## **SeaNotes does not automatically back up or sync your data.**
 
 ## Data Sharing
 
